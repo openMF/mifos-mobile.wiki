@@ -1,3 +1,3 @@
 #Demo Credentials
-1. Username: **mifos_user**
+1. Username: **mifos**
 2. Password: **password**
