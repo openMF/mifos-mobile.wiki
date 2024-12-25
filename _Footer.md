@@ -1,5 +1,8 @@
-#Self Service API Documentation
-API: https://demo.mifos.io/api-docs/apiLive.htm#selfbasicauth
+# 🔗Links
 
-#Latest APK
-Drive Link: https://drive.google.com/open?id=0B5wnE0S3WxbsSVZ4MkdRejBCNjQ
+- Self Service API - https://demo.mifos.io/api-docs/apiLive.htm#selfbasicauth
+- Join Firebase Android App Testing - https://appdistribution.firebase.dev/i/87a469306176a52a
+- Kotlin Multiplatform - https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html
+- JetBrains Toolbox - https://www.jetbrains.com/toolbox-app/
+- Compose Multiplatform - https://www.jetbrains.com/compose-multiplatform/
+- Fastlane - https://docs.fastlane.tools/
