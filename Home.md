@@ -16,17 +16,17 @@
 ```yaml
 project-root/ Mifos Mobile
 │
-├── buildLogic/            # Shared build configuration(Gradle)
+├── buildLogic/                # Shared build configuration(Gradle)
 │
-├── core/                  # Core business logic module
-│   ├── common/            # Common code shared across platforms(KMP)
-│   ├── model/             # Model classes and data structures(KMP)
-│   ├── data/              # Data models and repositories(KMP)
-│   ├── network/           # Networking and API clients(KMP)
-│   ├── domain/            # Domain-specific logic(KMP)
-│   ├── ui/                # UI components and screens(CMP)
-│   ├── designsystem/      # App-wide design system(CMP)
-│   └── datastore/         # Local data storage(KMP)
+├── core/                      # Core business logic module
+│   ├── common/                # Common code shared across platforms(KMP)
+│   ├── model/                 # Model classes and data structures(KMP)
+│   ├── data/                  # Data models and repositories(KMP)
+│   ├── network/               # Networking and API clients(KMP)
+│   ├── domain/                # Domain-specific logic(KMP)
+│   ├── ui/                    # UI components and screens(CMP)
+│   ├── designsystem/          # App-wide design system(CMP)
+│   └── datastore/             # Local data storage(KMP)
 │
 ├── feature/                   # CMP Feature Specific module
 │   ├── about/                 # CMP about specific module
@@ -49,7 +49,10 @@ project-root/ Mifos Mobile
 │   ├── update-password/       # CMP update-password specific logic
 │   └── user-profile/          # CMP user-profiel specific logic
 │
-├── mifospay-android/      # Android Application module
+├── androidApp/                # Android Application module
+├── iosApp/                    # iOS Application module
+│
+└── shared/                    # Shared Kotlin Multiplatform code
 ```
 
 ## Contributing
