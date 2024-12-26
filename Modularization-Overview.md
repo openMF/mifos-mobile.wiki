@@ -45,6 +45,74 @@ project-root/ Mifos Mobile
 └── shared/                    # Shared Kotlin Multiplatform code
 ```
 
+```mermaid
+
+flowchart TB
+    subgraph Mifos[Mifos Mobile Project]
+        direction TB
+        
+        subgraph Core[Core Module]
+            direction LR
+            kmp[KMP Modules<br/>common, model, data<br/>network, domain, datastore]
+            cmp[CMP Modules<br/>ui, designsystem]
+        end
+        
+        subgraph Features[Feature Modules]
+            direction LR
+            auth_group[Auth Features<br/>auth, update-password]
+            account_group[Account Features<br/>accounts, user-profile<br/>settings]
+            transaction_group[Transaction Features<br/>loan, savings<br/>recent-transaction<br/>third-party-transfer<br/>transfer-process]
+            other_group[Other Features<br/>about, beneficiary<br/>client-charge, guarantor<br/>help, home, location<br/>notification, qr]
+        end
+        
+        Apps[Platform Apps<br/>androidApp, iosApp]
+        Build[Build Logic]
+        Shared[Shared KMP]
+    end
+    
+    %% Connections
+    Core --> Apps
+    Features --> Apps
+    Shared --> Apps
+    Build --> Apps
+    
+    %% Styles
+    classDef default fill:#ffffff,stroke:#333,stroke-width:2px,color:#333
+    classDef mifosGroup fill:#f8f9fa,stroke:#495057,stroke-width:3px,color:#212529
+    
+    classDef coreGroup fill:#e3f2fd,stroke:#1976d2,stroke-width:2px,color:#0d47a1
+    classDef featureGroup fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px,color:#4a148c
+    
+    classDef kmpModule fill:#bbdefb,stroke:#1976d2,stroke-width:2px,color:#0d47a1
+    classDef cmpModule fill:#90caf9,stroke:#1976d2,stroke-width:2px,color:#0d47a1
+    
+    classDef authModule fill:#e1bee7,stroke:#7b1fa2,stroke-width:2px,color:#4a148c
+    classDef accountModule fill:#ce93d8,stroke:#7b1fa2,stroke-width:2px,color:#4a148c
+    classDef transactionModule fill:#ba68c8,stroke:#7b1fa2,stroke-width:2px,color:#4a148c
+    classDef otherModule fill:#ab47bc,stroke:#7b1fa2,stroke-width:2px,color:#ffffff
+    
+    classDef appModule fill:#ffcdd2,stroke:#c62828,stroke-width:2px,color:#b71c1c
+    classDef buildModule fill:#ffe0b2,stroke:#ef6c00,stroke-width:2px,color:#e65100
+    classDef sharedModule fill:#c8e6c9,stroke:#388e3c,stroke-width:2px,color:#1b5e20
+    
+    %% Apply styles
+    class Mifos mifosGroup
+    class Core coreGroup
+    class Features featureGroup
+    
+    class kmp kmpModule
+    class cmp cmpModule
+    
+    class auth_group authModule
+    class account_group accountModule
+    class transaction_group transactionModule
+    class other_group otherModule
+    
+    class Apps appModule
+    class Build buildModule
+    class Shared sharedModule
+
+```
 
 ## Benefits of modularization
 
