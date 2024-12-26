@@ -21,7 +21,7 @@ Welcome to the Mifos Mobile wiki. This comprehensive document outlines how to co
 
 ## Code of Conduct
 
-Mifos has adopted a Code of Conduct that we expect project participants to adhere to. Please read [the full text](CODE_OF_CONDUCT.md) so that you can understand what actions will and will not be tolerated.
+Mifos has adopted a Code of Conduct that we expect project participants to adhere to. Please read [the full text](https://github.com/openMF/mifos-mobile/blob/development/CODE_OF_CONDUCT.md) so that you can understand what actions will and will not be tolerated.
 
 > \[!Note]
 > **We're moving to Jira for issue tracking. Please use [Jira](https://mifosforge.jira.com/jira/software/c/projects/MM/issues/?filter=allissues&jql=project%20%3D%20%22MM%22%20ORDER%20BY%20created%20DESC) for issue tracking.**
